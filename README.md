@@ -14,7 +14,6 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-<TIPO_DA_LICENCA>-blue?style=for-the-badge)
 
 </div>
 
@@ -49,14 +48,14 @@ O sistema é dividido em dois serviços de backend com responsabilidades distint
 - **back_end (Java/Spring Boot):** API REST com persistência em MySQL para usuários, sondas e operações.
 
 ```text
-┌───────────┐  Serial (JSON)  ┌──────────────────────┐   HTTP :8001    ┌──────────────┐
+┌───────────┐  Serial (JSON)  ┌──────────────────────┐   HTTP :8001     ┌──────────────┐
 │  Arduino  │────────────────▶│ serial-api (FastAPI) │────────────────▶│              │
-│ (sensores)│                 │ CSV em dados/AAAA-MM-DD                │   Frontend   │
-└───────────┘                 └──────────────────────┘                │ React + Vite │
-                                                                      │   :5173      │
-                              ┌──────────────────────┐   HTTP :8080   │              │
+│ (sensores)│                 │ CSV em dados/AAAA-MM-DD                 │   Frontend   │
+└───────────┘                 └──────────────────────┘                  │ React + Vite │
+                                                                        │   :5173      │
+                              ┌──────────────────────┐   HTTP :8080     │              │
                               │ back_end (Spring Boot)│◀──────────────▶│              │
-                              └──────────┬───────────┘                └──────────────┘
+                              └──────────┬───────────┘                  └──────────────┘
                                          │ JDBC
                                          ▼
                                   ┌──────────────┐
