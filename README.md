@@ -30,7 +30,6 @@
 - [Estrutura do Projeto](#-estrutura-do-projeto)
 - [Contribuição](#-contribuição)
 - [Autores](#-autores)
-- [Licença](#-licença)
 
 ---
 
