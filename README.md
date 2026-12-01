@@ -295,9 +295,3 @@ Evite alterar arquivos compartilhados (como `App.css`) sem alinhar com o grupo.
 - [@joaopaulo-arabia](https://github.com/joaopaulo-arabia)
 - [@joaoguilhermean26-star](https://github.com/joaoguilhermean26-star)
 - [@Dagnoni](https://github.com/Dagnoni)
-
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob a licença **<TIPO_DA_LICENCA>**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
